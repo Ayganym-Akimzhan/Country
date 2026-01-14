@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Countries</title>
+    <style>
+      body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        font-family: sans-serif;
+      }
+      .top {
+        display: flex;
+        gap: 1000px;
+        align-items: center;
+      }
+      .moon-mode {
+        display: flex;
+        align-items: center;
+      }
+      .moon {
+        width: 60px;
+        height: 60px;
+      }
+      .info-page {
+        width: 100%;
+        height: auto;
+        padding: 70px;
+        gap: 50px;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        background-color: whitesmoke;
+      }
+      .search {
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        height: 40px;
+        width: 300px;
+        background-color: white;
+      }
+      .search-input {
+        border: none;
+      }
+      .filter {
+        background-color: white;
+        border: none;
+        padding: 15px;
+        height: 60px;
+        width: 200px;
+      }
+      .center {
+        display: flex;
+        gap: 680px;
+      }
+      .flags {
+        display: grid;
+        width: 1200px;
+        height: auto;
+        gap: 70px;
+        grid-template-areas:
+          "flag1 flag2 flag3 flag4"
+          "flag5 flag6 flag7 flag8 ";
+      }
+
+      .flag1 {
+        grid-area: flag1;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      .flag1:hover {
+        background-color: gainsboro;
+      }
+      .flag2:hover {
+        background-color: gainsboro;
+      }
+      .flag3:hover {
+        background-color: gainsboro;
+      }
+      .flag4:hover {
+        background-color: gainsboro;
+      }
+      .flag5:hover {
+        background-color: gainsboro;
+      }
+      .flag6:hover {
+        background-color: gainsboro;
+      }
+      .flag7:hover {
+        background-color: gainsboro;
+      }
+      .flag8:hover {
+        background-color: gainsboro;
+      }
+      .flag2 {
+        grid-area: flag2;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      .flag3 {
+        grid-area: flag3;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      .flag4 {
+        grid-area: flag4;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      .flag5 {
+        grid-area: flag5;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      .flag6 {
+        grid-area: flag6;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      .flag7 {
+        grid-area: flag7;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      .flag8 {
+        grid-area: flag8;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      .image-flag {
+        width: 250px;
+        height: 150px;
+      }
+      .text {
+        padding: 10px;
+      }
+      @media screen and (max-width: 768px) {
+        .flags {
+          grid-template-areas:
+            "flag1 flag2"
+            "flag3 flag4" "flag5 flag6" "flag7 flag8";
+          height: auto;
+          gap: 60px;
+          width: 100%;
+        }
+        .info-page {
+          padding: 20px;
+        }
+        .image-flag {
+          width: 350px;
+          height: 200px;
+        }
+        .top {
+          display: flex;
+          gap: 300px;
+          align-items: center;
+        }
+        .center {
+          display: flex;
+          gap: 200px;
+        }
+      }
+
+      @media screen and (max-width: 450px) {
+        .flags {
+          grid-template-areas:
+            "flag1 "
+            "flag2" "flag3" "flag4" "flag5" "flag6" "flag7" "flag8";
+          height: auto;
+          gap: 60px;
+          width: 100%;
+        }
+        .image-flag {
+          width: 100%;
+          height: 200px;
+        }
+        .top {
+          display: flex;
+          gap: 100px;
+          align-items: center;
+        }
+        .center {
+          display: flex;
+          gap: 20px;
+        }
+        .search {
+          height: 40px;
+          width: 200px;
+        }
+        .filter {
+          padding: 10px;
+          height: 60px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="top">
+      <div class="text">
+        <h2>Where is the world?</h2>
+      </div>
+      <div class="moon-mode">
+        <img
+          class="moon"
+          src="images/moon Background Removed.png"
+          alt="imag-of-moon"
+        />
+        <h3>Dark Mode</h3>
+      </div>
+    </div>
+    <div class="info-page">
+      <div class="center">
+        <form class="search">
+          <img
+            style="width: 40px; height: 40px"
+            src="images/search Background Removed 2.png"
+          />
+          <input
+            type="text"
+            class="search-input"
+            placeholder="Search for a country "
+          />
+        </form>
+        <select class="filter">
+          <option>Filter by Region</option>
+          <option>Africa</option>
+          <option>America</option>
+          <option>Asia</option>
+          <option>Europe</option>
+          <option>Oceania</option>
+        </select>
+      </div>
+      <div class="flags">
+        <div class="flag1">
+          <img class="image-flag" src="images/Flag_of_Germany.svg.png" />
+          <div class="text">
+            <h3>Germany</h3>
+            <p>Population: 1.770.500</p>
+            <p>Region: Europe</p>
+            <p>Capital: Berlin</p>
+          </div>
+        </div>
+        <div class="flag2">
+          <img class="image-flag" src="images/usa.png" />
+          <div class="text">
+            <h3>United States of America</h3>
+            <p>Population: 323.947.500</p>
+            <p>America</p>
+            <p>Capital:Washington</p>
+          </div>
+        </div>
+        <div class="flag3">
+          <img class="image-flag" src="images/Flag_of_Brazil.svg.png" />
+          <div class="text">
+            <h3>Brazil</h3>
+            <p>Population: 206.135.893</p>
+            <p>Region: America</p>
+            <p>Capital: Brasília</p>
+          </div>
+        </div>
+        <div class="flag4">
+          <img class="image-flag" src="images/Flag_of_Iceland.png" />
+          <div class="text">
+            <h3>Iceland</h3>
+            <p>Population: 334.300</p>
+            <p>Region: Europe</p>
+            <p>Capital: Reykjavik</p>
+          </div>
+        </div>
+        <div class="flag5">
+          <img class="image-flag" src="images/Flag-Afghanistan.webp" />
+          <div class="text">
+            <h3>Afghanistan</h3>
+            <p>Population: 32.225.000</p>
+            <p>Region: Asia</p>
+            <p>Capital: Kabul</p>
+          </div>
+        </div>
+        <div class="flag6">
+          <img class="image-flag" src="images/Flag_of_Åland.png" />
+          <div class="text">
+            <h3>Åland Islands</h3>
+            <p>Population: 24 .876</p>
+            <p>Region: Europe</p>
+            <p>Capital: Mariehamn</p>
+          </div>
+        </div>
+        <div class="flag7">
+          <img class="image-flag" src="images/Flag_of_Albania.svg.png" />
+          <div class="text">
+            <h3>Albania</h3>
+            <p>Population: 2.877.797</p>
+            <p>Region: Europe</p>
+            <p>Capital: Tirana</p>
+          </div>
+        </div>
+        <div class="flag8">
+          <img class="image-flag" src="images/Flag_of_Algeria.svg.webp" />
+          <div class="text">
+            <h3>Algeria</h3>
+            <p>Population: 43.851.044</p>
+            <p>Region: Africa</p>
+            <p>Capital: Algiers</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
